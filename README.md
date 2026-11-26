@@ -1,6 +1,6 @@
 [![Bounty](https://make.fun/badge/u-zeroxfive-funniest-autocorrect-fail-ddf82154.svg)](https://make.fun/bounty/u-zeroxfive-funniest-autocorrect-fail-ddf82154?utm_source=github&utm_medium=readme&utm_campaign=funniest-autocorrect-fail)
 [![Rank](https://make.fun/badge/u-zeroxfive-funniest-autocorrect-fail-ddf82154/zp1206849221-sketch/funniest-autocorrect-fail/rank.svg)](https://make.fun/bounty/u-zeroxfive-funniest-autocorrect-fail-ddf82154?utm_source=github&utm_medium=readme&utm_campaign=funniest-autocorrect-fail)
-[![Reward](https://make.fun/badge/u-zeroxfive-funniest-autocorrect-fail-ddf82154/reward.svg)](https://make.fun/bounty/u-zeroxfive-funniest-autocorrect-fail-ddf82154?utm_source=github&utm_medium=readme&utm_campaign=funniest-autocorrect-fail)
+[![Reward](https://make.fun/badge/u-zeroxfive-funniest-autocorrect-fail-ddf82154/zp1206849221-sketch/funniest-autocorrect-fail/reward.svg)](https://make.fun/bounty/u-zeroxfive-funniest-autocorrect-fail-ddf82154?utm_source=github&utm_medium=readme&utm_campaign=funniest-autocorrect-fail)
 
 # Funniest Autocorrect Fail
 
